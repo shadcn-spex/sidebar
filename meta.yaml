@@ -1,0 +1,11 @@
+name: sidebar
+org: shadcn-spex
+version: 0.1.0
+description: "Pins the shadcn/ui sidebar contract: 23 composable parts, offcanvas/icon/none collapsing, Cmd/Ctrl+B toggle, cookie persistence, and mobile sheet presentation."
+license: MIT
+repository: https://github.com/shadcn-spex/sidebar
+languages: [en]
+reference:
+  typescript:
+    agent: Claude Code
+    model: claude-fable-5
