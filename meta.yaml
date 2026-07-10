@@ -9,3 +9,22 @@ reference:
   typescript:
     agent: Claude Code
     model: claude-fable-5
+dependencies:
+  shadcn-spex/button:
+    version: ^0.1.0
+    mode: compose
+  shadcn-spex/input:
+    version: ^0.1.0
+    mode: compose
+  shadcn-spex/separator:
+    version: ^0.1.0
+    mode: compose
+  shadcn-spex/sheet:
+    version: ^0.1.0
+    mode: compose
+  shadcn-spex/skeleton:
+    version: ^0.1.0
+    mode: compose
+  shadcn-spex/tooltip:
+    version: ^0.1.0
+    mode: compose
